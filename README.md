@@ -19,3 +19,4 @@ Full-stack **Next.js (App Router) + TypeScript** app ready for **Vercel** deploy
 4. Run `npm install && npm run dev`.
 5. Push to GitHub and import into Vercel with the same environment variables.
 "# FinControl-Pro" 
+https://balajicybersecurity.vercel.app/
